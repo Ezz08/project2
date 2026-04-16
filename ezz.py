@@ -38,7 +38,7 @@ class Triangle(Shape):
         print(f"It is a triangle with an area of {self.width * self.height / 2}")
 
 
-circle = Circle("Red", True, 5)
+circle = Circle("Red", True, 4.5)
 square = Square("Blue", False, 7)
 triangle = Triangle("purple", True, 4, 9)
 
